@@ -1,0 +1,33 @@
+body {
+  background-color: rgb(251, 221, 226);
+  font-family: "Fredoka", "Comic Sans MS", sans-serif;
+  line-height: 1.6;
+  margin: 40px;
+}
+
+
+main {
+  max-width: 750px;                 
+  margin: 0 auto;                   
+  background-color: white;          
+  padding: 30px;                    
+  border: 3px solid darkblue;       
+}
+
+h1 {
+  color: darkblue;
+  text-align: center;
+}
+
+h2 {
+  color: darkblue;
+}
+
+p {
+  font-size: 18px;
+  text-align: justify;
+}
+
+a {
+  color: rgb(140, 27, 50);
+}
